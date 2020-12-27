@@ -1,6 +1,6 @@
 [[https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png|alt=Cotharticren]]
 
-//zip method currently via radicaldeepscale.com//To run: docker run -a stdin -a stdout -i -t radicaldeepscale/cotharticren
+//zip method currently via radicaldeepscale.com//To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
 
 Use sudo if needed.
 
