@@ -4,7 +4,7 @@ Cotharticren will pipe the Artcren's input and results in the executable local d
 
 Zip method currently in use at radicaldeepscale.com and cotharticren.com
 
-////Not Currently in use////To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
+////Not currently in use////To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
 
 Use sudo if needed.////
 
