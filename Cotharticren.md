@@ -2,9 +2,11 @@
 
 Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _CotharticrenOuput.txt_
 
-//zip method currently via radicaldeepscale.com//To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
+//zip method currently via radicaldeepscale.com//
 
-Use sudo if needed.
+////Not Currently in use////To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
+
+Use sudo if needed.////
 
 <a href='https://ko-fi.com/X8X629XCK' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi5.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
