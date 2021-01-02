@@ -2,7 +2,7 @@
 
 Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _CotharticrenOuput.txt_
 
-Zip method currently in use at radicaldeepscale.com
+Zip method currently in use at radicaldeepscale.com and cotharticren.com
 
 ////Not Currently in use////To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
 
