@@ -1,6 +1,6 @@
 [[https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png|alt=Cotharticren]]
 
-Cotharticren will put the Artcren's input and results in the executable local directory as a text file labeled: _CotharticrenOuput.txt_
+Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _CotharticrenOuput.txt_
 
 //zip method currently via radicaldeepscale.com//To run: docker run -a stdin -a stdout -i -t dartmeadow/cotharticren
 
