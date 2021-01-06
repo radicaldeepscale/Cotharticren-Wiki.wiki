@@ -1,1 +1,1 @@
-[Download Cotharticren](https://github.com/radicaldeepscale/cotharticren/releases/download/v1.0/Cotharticren.zip)
+[Download Cotharticren](https://github.com/radicaldeepscale/Cotharticren/releases/download/1.5/CotharticrenSystems.zip)
