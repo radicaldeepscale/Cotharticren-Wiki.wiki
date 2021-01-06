@@ -1,3 +1,9 @@
+Cotharticren Systems Meadow Package
+
+Console Interface.
+The Meadow Package is broken up into independent nodes of Cotharticren each with their own Articren result text files.
+You can assign icons from the icon directory inside the zip file.
+
 [[https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png|alt=Cotharticren]]
 
 Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _ArticrenJournal.txt_
