@@ -5,7 +5,7 @@ The Meadow Package is broken up into independent nodes of Cotharticren each with
 You can assign icons from the icon directory inside the zip file.
 
 [[https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png|alt=Cotharticren]]
-[[https://github.com/radicaldeepscale/cotharticren/blob/main/CotharticrenSystemsMeadow.png.png|alt=Cotharticren Systems Meadow]]
+[[https://github.com/radicaldeepscale/cotharticren/blob/main/CotharticrenSystemsMeadow.png|alt=Cotharticren Systems Meadow]]
 
 Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _ArticrenJournal.txt_
 
