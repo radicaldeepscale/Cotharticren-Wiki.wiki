@@ -1,12 +1,16 @@
 Cotharticren Systems Meadow
 
-The v1.6 CSM Release Gives the Meadow 16 Nodes adding the: Nozzle based on the Break Node.
+The v1.7 CSM Release Gives the Meadow 17 Nodes adding the: Nozzle based on the Break Node &:
+
+New:
+Mars Artemis Node
 
 Console Interface.
 The Meadow Package is broken up into independent nodes of Cotharticren each with their own Articren result text files.
 You can assign icons from the icon directory inside the zip file.
-[[https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png|alt=Cotharticren]]
-[[https://github.com/radicaldeepscale/cotharticren/blob/main/CotharticrenSystemsMeadow.png|alt=Cotharticren Systems Meadow]]
+
+![Cotharticren](https://github.com/radicaldeepscale/cotharticren/blob/main/cotharticren.png)
+![Cotharticren](https://github.com/radicaldeepscale/cotharticren/blob/main/CotharticrenSystemsMeadow.png)
 
 Cotharticren will pipe the Artcren's input and results in the executable local directory as a text file labeled: _ArticrenJournal.txt_
 
