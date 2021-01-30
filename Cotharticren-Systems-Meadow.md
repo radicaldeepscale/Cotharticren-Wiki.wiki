@@ -1,6 +1,6 @@
 Cotharticren Systems Meadow
 
-The v1.7 CSM Release Gives the Meadow 17 Nodes adding the: Nozzle based on the Break Node &
+The v1.7 CSM Release Gives the Meadow 18 Nodes adding the: Nozzle based on the Break Node &
 
 New:
 Mars Artemis Node
