@@ -2,9 +2,7 @@ Cotharticren Systems Meadow
 
 The v1.8 CSM Release Gives the Meadow 20 Nodes adding the: Nozzle based on the Break Node &
 
-New:
-Mars Artemis Node
-Moon Artemis Node
+New: Mars Artemis Node | Moon Artemis Node
 
 Console Interface.
 The Meadow Package is broken up into independent nodes of Cotharticren each with their own Articren result text files.
