@@ -2,6 +2,15 @@ Cotharticren Systems Meadow
 
 The v1.9 CSM Release Gives the Meadow 20 Nodes adding the: Nozzle based on the Break Node &
 
+Required Drivers: ___________________
+[Standard C++ Library](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0)
+
+[Gcc such as Cygwin](https://cygwin.com/install.html)
+________________
+
+The drivers are only need for Windows. The Meadow executables will then run.
+
+________________
 New: Mars Artemis Node | Moon Artemis Node | Catalyst Node (Sensor Integration)
 
 Console Interface.
