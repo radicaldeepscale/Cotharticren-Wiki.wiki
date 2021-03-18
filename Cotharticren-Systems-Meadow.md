@@ -7,6 +7,8 @@ Required Drivers: ___________________
 [Standard C++ Library](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0)
 
 [Gcc such as MinGW](https://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/installer/mingw-w64-install.exe/download)
+______________________
+As well add MinGW to Your Windows Environment Variables: C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin
 ________________
 
 The drivers are only need for Windows. The Meadow executables will then run.
