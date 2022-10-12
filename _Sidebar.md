@@ -1,1 +1,1 @@
-[Download Cotharticren](https://github.com/radicaldeepscale/Cotharticren/releases/download/v1.9/CotharticrenSystemsMeadow.zip)
+[Legacy: Download Cotharticren](https://github.com/radicaldeepscale/Cotharticren/releases/download/v1.9/CotharticrenSystemsMeadow.zip)
